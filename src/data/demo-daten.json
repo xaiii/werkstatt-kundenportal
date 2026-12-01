@@ -1,0 +1,2742 @@
+{
+ "referenzDatum": "2026-12-01",
+ "kunden": [
+  {
+   "id": "k-feinart",
+   "typ": "Geschäftskunde/Händler",
+   "name": "Jonas Feinart",
+   "firma": "Feinart MERS",
+   "telefon": "0203 0000111",
+   "email": "einkauf@feinart-mers.example",
+   "strasse": "Königstraße 1",
+   "plz": "47051",
+   "ort": "Duisburg",
+   "kontaktweg": "E-Mail",
+   "freigabeLimit": 150,
+   "notizIntern": "Hauptauftraggeber. Sammelrechnung monatlich, Zahlungsziel 14 Tage."
+  },
+  {
+   "id": "k-sonnenberg",
+   "typ": "Juwelier",
+   "name": "Martina Sonnenberg",
+   "firma": "Juwelier Sonnenberg",
+   "telefon": "02151 0000222",
+   "email": "werkstatt@juwelier-sonnenberg.example",
+   "strasse": "Rheinstraße 5",
+   "plz": "47798",
+   "ort": "Krefeld",
+   "kontaktweg": "Telefon",
+   "notizIntern": "Rabatt 10 % auf Arbeitslohn vereinbart."
+  },
+  {
+   "id": "k-lindqvist",
+   "typ": "Privatkunde",
+   "name": "Peter Lindqvist",
+   "telefon": "0151 00000101",
+   "email": "p.lindqvist@example.de",
+   "strasse": "Am Lindenhof 3",
+   "plz": "47443",
+   "ort": "Moers",
+   "kontaktweg": "WhatsApp",
+   "notizIntern": "Sammler, sehr detailverliebt – Fotos wichtig."
+  },
+  {
+   "id": "k-broekelmann",
+   "typ": "Privatkunde",
+   "name": "Anna Brökelmann",
+   "telefon": "0151 00000102",
+   "email": "anna.broekelmann@example.de",
+   "plz": "47441",
+   "ort": "Moers",
+   "kontaktweg": "E-Mail"
+  },
+  {
+   "id": "k-tiedemann",
+   "typ": "Privatkunde",
+   "name": "Helga Tiedemann",
+   "telefon": "02841 0000103",
+   "email": "h.tiedemann@example.de",
+   "plz": "47445",
+   "ort": "Moers",
+   "kontaktweg": "Telefon"
+  },
+  {
+   "id": "k-wendtland",
+   "typ": "Privatkunde",
+   "name": "Lukas Wendtland",
+   "telefon": "0160 00000104",
+   "email": "lukas.wendtland@example.de",
+   "plz": "47475",
+   "ort": "Kamp-Lintfort",
+   "kontaktweg": "WhatsApp"
+  },
+  {
+   "id": "k-oppermann",
+   "typ": "Privatkunde",
+   "name": "Sabine Oppermann",
+   "telefon": "0171 00000105",
+   "email": "s.oppermann@example.de",
+   "plz": "46483",
+   "ort": "Wesel",
+   "kontaktweg": "E-Mail"
+  },
+  {
+   "id": "k-overbeck",
+   "typ": "Privatkunde",
+   "name": "Frank Overbeck",
+   "telefon": "0152 00000106",
+   "email": "frank.overbeck@example.de",
+   "plz": "47441",
+   "ort": "Moers",
+   "kontaktweg": "Telefon",
+   "notizIntern": "Zahlt bar bei Abholung."
+  },
+  {
+   "id": "k-haverkamp",
+   "typ": "Privatkunde",
+   "name": "Ingrid Haverkamp",
+   "telefon": "02841 0000107",
+   "email": "i.haverkamp@example.de",
+   "plz": "47447",
+   "ort": "Moers",
+   "kontaktweg": "Telefon"
+  },
+  {
+   "id": "k-yilmazer",
+   "typ": "Privatkunde",
+   "name": "Deniz Yılmazer",
+   "telefon": "0157 00000108",
+   "email": "deniz.yilmazer@example.de",
+   "plz": "47441",
+   "ort": "Moers",
+   "kontaktweg": "WhatsApp"
+  },
+  {
+   "id": "k-brandhorst",
+   "typ": "Privatkunde",
+   "name": "Wilhelm Brandhorst",
+   "telefon": "02842 0000109",
+   "email": "w.brandhorst@example.de",
+   "plz": "47506",
+   "ort": "Neukirchen-Vluyn",
+   "kontaktweg": "Telefon"
+  },
+  {
+   "id": "k-kessler",
+   "typ": "Privatkunde",
+   "name": "Miriam Keßler",
+   "telefon": "0176 00000110",
+   "email": "miriam.kessler@example.de",
+   "plz": "47228",
+   "ort": "Duisburg",
+   "kontaktweg": "E-Mail"
+  }
+ ],
+ "sammellieferungen": [
+  {
+   "id": "sl-2026-10",
+   "kundeId": "k-feinart",
+   "bezeichnung": "Sammellieferung Oktober 2026",
+   "angekuendigtAm": "2026-10-10",
+   "bemerkung": "4 Uhren, Abholung durch Kurier"
+  },
+  {
+   "id": "sl-2026-11",
+   "kundeId": "k-feinart",
+   "bezeichnung": "Sammellieferung November 2026",
+   "angekuendigtAm": "2026-11-07"
+  },
+  {
+   "id": "sl-2026-12",
+   "kundeId": "k-feinart",
+   "bezeichnung": "Sammellieferung Dezember 2026",
+   "angekuendigtAm": "2026-11-29",
+   "bemerkung": "Lieferung per Kurier am Freitag"
+  }
+ ],
+ "auftraege": [
+  {
+   "id": "a-001",
+   "nummer": "W-2026-0001",
+   "token": "n2AAsisiiASJaAsaaASa",
+   "kundeId": "k-feinart",
+   "status": "abgeschlossen",
+   "erstelltAm": "2026-10-12T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-10-12T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-14T09:13:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-16T10:26:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-18T11:39:00.000Z",
+     "status": "kv_erstellt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-21T12:52:00.000Z",
+     "status": "warten_freigabe",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-23T13:05:00.000Z",
+     "status": "freigegeben",
+     "person": "Kunde (online)"
+    },
+    {
+     "zeit": "2026-10-25T14:18:00.000Z",
+     "status": "warten_ersatzteile",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-27T15:31:00.000Z",
+     "status": "revision",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-29T08:44:00.000Z",
+     "status": "optik",
+     "person": "David"
+    },
+    {
+     "zeit": "2026-10-31T09:57:00.000Z",
+     "status": "regulierung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-02T10:10:00.000Z",
+     "status": "dichtigkeit",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-05T11:23:00.000Z",
+     "status": "endkontrolle",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-07T12:36:00.000Z",
+     "status": "fertig",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-09T13:49:00.000Z",
+     "status": "abgeschlossen",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Rolex",
+    "modell": "Datejust 36",
+    "referenz": "16234",
+    "kaliber": "Rolex 3135",
+    "antrieb": "Automatik",
+    "material": "Bicolor Stahl/Gold",
+    "glas": "Saphir",
+    "band": "Jubilee",
+    "komplikationen": [
+     "Datum"
+    ]
+   },
+   "befundTags": [
+    "Gang nach",
+    "Gehäuse zerkratzt"
+   ],
+   "leistungen": [
+    "vollrevision",
+    "polieren"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2026-11-11",
+   "voraussichtlichFertig": "2026-11-09",
+   "zustaendig": "Knut",
+   "kommissionsnummer": "FM-2610-01",
+   "sammellieferungId": "sl-2026-10",
+   "fotos": [
+    {
+     "id": "f1",
+     "kategorie": "Eingang",
+     "zeit": "2026-10-13T10:00:00.000Z",
+     "kundensichtbar": true,
+     "src": "demo:eingang",
+     "beschreibung": "Zustand bei Eingang"
+    },
+    {
+     "id": "f2",
+     "kategorie": "Nachher",
+     "zeit": "2026-11-08T10:00:00.000Z",
+     "kundensichtbar": true,
+     "src": "demo:nachher",
+     "beschreibung": "Nach Revision und Politur"
+    }
+   ],
+   "kv": {
+    "erstelltAm": "2026-10-18T11:39:00.000Z",
+    "positionen": [
+     {
+      "art": "Arbeit",
+      "bezeichnung": "Vollrevision Uhrwerk",
+      "menge": 4,
+      "einzelpreisNetto": 85
+     },
+     {
+      "art": "Pauschale",
+      "bezeichnung": "Gehäuse und Band polieren/satinieren",
+      "menge": 1,
+      "einzelpreisNetto": 120
+     },
+     {
+      "art": "Pauschale",
+      "bezeichnung": "Dichtungssatz und Dichtigkeitsprüfung",
+      "menge": 1,
+      "einzelpreisNetto": 45
+     }
+    ],
+    "status": "freigegeben",
+    "entscheidung": {
+     "datum": "2026-10-18T09:00:00.000Z",
+     "art": "online",
+     "durch": "Feinart MERS (Portal)"
+    }
+   },
+   "endbetragBrutto": 690.2,
+   "rechnungsnummer": "R-2026-0412",
+   "zahlungsstatus": "bezahlt",
+   "garantieBis": "2028-10-31",
+   "notizenKunde": [],
+   "quelle": "Werkstatt",
+   "notizenIntern": [],
+   "lagerort": "Ausgang",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-002",
+   "nummer": "W-2026-0002",
+   "token": "JA2JsAsaAsJJsaaisaJs",
+   "kundeId": "k-feinart",
+   "status": "abgeschlossen",
+   "erstelltAm": "2026-10-12T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-10-12T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-14T09:13:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-16T10:26:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-18T11:39:00.000Z",
+     "status": "kv_erstellt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-20T12:52:00.000Z",
+     "status": "warten_freigabe",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-22T13:05:00.000Z",
+     "status": "freigegeben",
+     "person": "Kunde (online)"
+    },
+    {
+     "zeit": "2026-10-24T14:18:00.000Z",
+     "status": "warten_ersatzteile",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-26T15:31:00.000Z",
+     "status": "revision",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-28T08:44:00.000Z",
+     "status": "optik",
+     "person": "David"
+    },
+    {
+     "zeit": "2026-10-30T09:57:00.000Z",
+     "status": "regulierung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-01T10:10:00.000Z",
+     "status": "dichtigkeit",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-03T11:23:00.000Z",
+     "status": "endkontrolle",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-05T12:36:00.000Z",
+     "status": "fertig",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-07T13:49:00.000Z",
+     "status": "abgeschlossen",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Omega",
+    "modell": "Speedmaster Professional",
+    "referenz": "3570.50",
+    "kaliber": "Omega 1861",
+    "antrieb": "Handaufzug",
+    "material": "Edelstahl",
+    "glas": "Acryl/Hesalit",
+    "band": "Stahlband sonstiges",
+    "komplikationen": [
+     "Chronograph",
+     "Tachymeter"
+    ]
+   },
+   "befundTags": [
+    "Chronograph-Fehler",
+    "Glas zerkratzt"
+   ],
+   "leistungen": [
+    "chrono_service",
+    "glaswechsel"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2026-11-11",
+   "voraussichtlichFertig": "2026-11-08",
+   "zustaendig": "Knut",
+   "kommissionsnummer": "FM-2610-02",
+   "sammellieferungId": "sl-2026-10",
+   "fotos": [],
+   "kv": {
+    "erstelltAm": "2026-10-18T11:39:00.000Z",
+    "positionen": [
+     {
+      "art": "Arbeit",
+      "bezeichnung": "Vollrevision Uhrwerk",
+      "menge": 5.5,
+      "einzelpreisNetto": 85
+     },
+     {
+      "art": "Ersatzteil",
+      "bezeichnung": "Hesalitglas original",
+      "menge": 1,
+      "einzelpreisNetto": 48
+     },
+     {
+      "art": "Pauschale",
+      "bezeichnung": "Dichtungssatz und Dichtigkeitsprüfung",
+      "menge": 1,
+      "einzelpreisNetto": 45
+     }
+    ],
+    "status": "freigegeben",
+    "entscheidung": {
+     "datum": "2026-10-18T09:00:00.000Z",
+     "art": "online",
+     "durch": "Feinart MERS (Portal)"
+    }
+   },
+   "endbetragBrutto": 666.4,
+   "rechnungsnummer": "R-2026-0413",
+   "zahlungsstatus": "Rechnung gestellt",
+   "garantieBis": "2028-10-31",
+   "notizenKunde": [],
+   "quelle": "Werkstatt",
+   "notizenIntern": [],
+   "lagerort": "Ausgang",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-003",
+   "nummer": "W-2026-0003",
+   "token": "2AJ2SS2JsiJAAAsAA2Aa",
+   "kundeId": "k-feinart",
+   "status": "fertig",
+   "erstelltAm": "2026-10-12T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-10-12T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-15T09:13:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-19T10:26:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-22T11:39:00.000Z",
+     "status": "kv_erstellt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-26T12:52:00.000Z",
+     "status": "warten_freigabe",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-29T13:05:00.000Z",
+     "status": "freigegeben",
+     "person": "Kunde (online)"
+    },
+    {
+     "zeit": "2026-11-02T14:18:00.000Z",
+     "status": "warten_ersatzteile",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-05T15:31:00.000Z",
+     "status": "revision",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-09T08:44:00.000Z",
+     "status": "optik",
+     "person": "David"
+    },
+    {
+     "zeit": "2026-11-12T09:57:00.000Z",
+     "status": "regulierung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-16T10:10:00.000Z",
+     "status": "dichtigkeit",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-19T11:23:00.000Z",
+     "status": "endkontrolle",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-23T12:36:00.000Z",
+     "status": "fertig",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Breitling",
+    "modell": "Navitimer",
+    "referenz": "A23322",
+    "kaliber": "Breitling 23 (Basis Valjoux 7753)",
+    "antrieb": "Automatik",
+    "material": "Edelstahl",
+    "glas": "Saphir",
+    "band": "Leder",
+    "komplikationen": [
+     "Chronograph",
+     "Datum"
+    ]
+   },
+   "befundTags": [
+    "steht",
+    "Feuchtigkeit/Kondenswasser"
+   ],
+   "leistungen": [
+    "chrono_service",
+    "dichtungen"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2026-12-04",
+   "voraussichtlichFertig": "2026-12-01",
+   "zustaendig": "Knut",
+   "kommissionsnummer": "FM-2610-03",
+   "sammellieferungId": "sl-2026-10",
+   "fotos": [
+    {
+     "id": "f3",
+     "kategorie": "Nachher",
+     "zeit": "2026-11-30T10:00:00.000Z",
+     "kundensichtbar": true,
+     "src": "demo:nachher",
+     "beschreibung": "Fertig zur Abholung"
+    }
+   ],
+   "kv": {
+    "erstelltAm": "2026-10-22T11:39:00.000Z",
+    "positionen": [
+     {
+      "art": "Arbeit",
+      "bezeichnung": "Vollrevision Uhrwerk",
+      "menge": 6,
+      "einzelpreisNetto": 85
+     },
+     {
+      "art": "Ersatzteil",
+      "bezeichnung": "Krone mit Dichtung",
+      "menge": 1,
+      "einzelpreisNetto": 65
+     },
+     {
+      "art": "Pauschale",
+      "bezeichnung": "Dichtungssatz und Dichtigkeitsprüfung",
+      "menge": 1,
+      "einzelpreisNetto": 45
+     }
+    ],
+    "status": "freigegeben",
+    "entscheidung": {
+     "datum": "2026-10-20T09:00:00.000Z",
+     "art": "telefonisch",
+     "durch": "Knut (Telefonat mit Hr. Feinart)"
+    }
+   },
+   "endbetragBrutto": 740.18,
+   "rechnungsnummer": "R-2026-0455",
+   "zahlungsstatus": "Rechnung gestellt",
+   "notizenKunde": [
+    {
+     "zeit": "2026-11-30T15:00:00.000Z",
+     "autor": "Knut",
+     "text": "Uhr ist fertig und kann mit der nächsten Kurierfahrt mit."
+    }
+   ],
+   "quelle": "Werkstatt",
+   "notizenIntern": [],
+   "lagerort": "Ausgang",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-004",
+   "nummer": "W-2026-0004",
+   "token": "222AiSaAAiS2aJJSaiSi",
+   "kundeId": "k-feinart",
+   "status": "endkontrolle",
+   "erstelltAm": "2026-10-12T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-10-12T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-16T09:13:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-20T10:26:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-24T11:39:00.000Z",
+     "status": "kv_erstellt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-28T12:52:00.000Z",
+     "status": "warten_freigabe",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-01T13:05:00.000Z",
+     "status": "freigegeben",
+     "person": "Kunde (online)"
+    },
+    {
+     "zeit": "2026-11-05T14:18:00.000Z",
+     "status": "warten_ersatzteile",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-09T15:31:00.000Z",
+     "status": "revision",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-13T08:44:00.000Z",
+     "status": "optik",
+     "person": "David"
+    },
+    {
+     "zeit": "2026-11-17T09:57:00.000Z",
+     "status": "regulierung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-21T10:10:00.000Z",
+     "status": "dichtigkeit",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-25T11:23:00.000Z",
+     "status": "endkontrolle",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Tudor",
+    "modell": "Black Bay 58",
+    "referenz": "79030N",
+    "kaliber": "Tudor MT5402",
+    "antrieb": "Automatik",
+    "material": "Edelstahl",
+    "glas": "Saphir",
+    "band": "Textil/NATO",
+    "komplikationen": [
+     "Taucherlünette"
+    ]
+   },
+   "befundTags": [
+    "Dellen/Schlagstellen",
+    "Gehäuse zerkratzt"
+   ],
+   "leistungen": [
+    "laserschweissen",
+    "polieren"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2026-12-06",
+   "voraussichtlichFertig": "2026-12-04",
+   "zustaendig": "David",
+   "kommissionsnummer": "FM-2610-04",
+   "sammellieferungId": "sl-2026-10",
+   "fotos": [],
+   "kv": {
+    "erstelltAm": "2026-10-24T11:39:00.000Z",
+    "positionen": [
+     {
+      "art": "Ersatzteil",
+      "bezeichnung": "Laserschweißen Hornkante",
+      "menge": 1,
+      "einzelpreisNetto": 150
+     },
+     {
+      "art": "Pauschale",
+      "bezeichnung": "Gehäuse und Band polieren/satinieren",
+      "menge": 1,
+      "einzelpreisNetto": 120
+     }
+    ],
+    "status": "freigegeben",
+    "entscheidung": {
+     "datum": "2026-10-22T09:00:00.000Z",
+     "art": "online",
+     "durch": "Feinart MERS (Portal)"
+    }
+   },
+   "zahlungsstatus": "offen",
+   "notizenKunde": [],
+   "quelle": "Werkstatt",
+   "notizenIntern": [],
+   "lagerort": "Werkbank",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-005",
+   "nummer": "W-2026-0005",
+   "token": "SABS2SJSsA2JS2aJ2aSa",
+   "kundeId": "k-feinart",
+   "status": "revision",
+   "erstelltAm": "2026-11-09T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-11-09T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-11T09:13:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-14T10:26:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-16T11:39:00.000Z",
+     "status": "kv_erstellt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-18T12:52:00.000Z",
+     "status": "warten_freigabe",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-20T13:05:00.000Z",
+     "status": "freigegeben",
+     "person": "Kunde (online)"
+    },
+    {
+     "zeit": "2026-11-23T14:18:00.000Z",
+     "status": "warten_ersatzteile",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-25T15:31:00.000Z",
+     "status": "revision",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "IWC",
+    "modell": "Portugieser Chronograph",
+    "referenz": "IW371446",
+    "kaliber": "IWC 79350",
+    "antrieb": "Automatik",
+    "material": "Edelstahl",
+    "glas": "Saphir",
+    "band": "Leder",
+    "komplikationen": [
+     "Chronograph",
+     "Kleine Sekunde"
+    ]
+   },
+   "befundTags": [
+    "Gang vor",
+    "magnetisiert"
+   ],
+   "leistungen": [
+    "chrono_service",
+    "entmagnetisieren"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2026-12-11",
+   "voraussichtlichFertig": "2026-12-09",
+   "zustaendig": "Knut",
+   "kommissionsnummer": "FM-2611-01",
+   "sammellieferungId": "sl-2026-11",
+   "fotos": [],
+   "kv": {
+    "erstelltAm": "2026-11-16T11:39:00.000Z",
+    "positionen": [
+     {
+      "art": "Arbeit",
+      "bezeichnung": "Vollrevision Uhrwerk",
+      "menge": 6,
+      "einzelpreisNetto": 85
+     },
+     {
+      "art": "Ersatzteil",
+      "bezeichnung": "Zugfeder",
+      "menge": 1,
+      "einzelpreisNetto": 38
+     }
+    ],
+    "status": "freigegeben",
+    "entscheidung": {
+     "datum": "2026-11-19T09:00:00.000Z",
+     "art": "online",
+     "durch": "Feinart MERS (Portal)"
+    }
+   },
+   "zahlungsstatus": "offen",
+   "notizenKunde": [],
+   "quelle": "Werkstatt",
+   "notizenIntern": [
+    {
+     "zeit": "2026-11-26T15:00:00.000Z",
+     "autor": "Knut",
+     "text": "Unruhwelle prüfen, leichtes Spiel."
+    }
+   ],
+   "lagerort": "Kiste",
+   "kiste": "K-17",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-006",
+   "nummer": "W-2026-0006",
+   "token": "aJssiTAJiiiaaJisaiAA",
+   "kundeId": "k-feinart",
+   "status": "warten_freigabe",
+   "erstelltAm": "2026-11-09T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-11-09T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-13T09:13:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-17T10:26:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-21T11:39:00.000Z",
+     "status": "kv_erstellt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-25T12:52:00.000Z",
+     "status": "warten_freigabe",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Omega",
+    "modell": "Seamaster 300M",
+    "referenz": "2531.80",
+    "kaliber": "Omega 1120",
+    "antrieb": "Automatik",
+    "material": "Edelstahl",
+    "glas": "Saphir",
+    "band": "Stahlband sonstiges",
+    "komplikationen": [
+     "Datum",
+     "Taucherlünette"
+    ]
+   },
+   "befundTags": [
+    "Gang nach",
+    "Krone defekt/schwergängig",
+    "Band defekt"
+   ],
+   "leistungen": [
+    "vollrevision",
+    "krone_tubus",
+    "bandreparatur"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2026-12-15",
+   "voraussichtlichFertig": "2026-12-17",
+   "zustaendig": "Knut",
+   "kommissionsnummer": "FM-2611-02",
+   "sammellieferungId": "sl-2026-11",
+   "fotos": [],
+   "kv": {
+    "erstelltAm": "2026-11-21T11:39:00.000Z",
+    "positionen": [
+     {
+      "art": "Arbeit",
+      "bezeichnung": "Vollrevision Uhrwerk",
+      "menge": 4,
+      "einzelpreisNetto": 85
+     },
+     {
+      "art": "Ersatzteil",
+      "bezeichnung": "Krone/Tubus Omega",
+      "menge": 1,
+      "einzelpreisNetto": 95
+     },
+     {
+      "art": "Ersatzteil",
+      "bezeichnung": "Bandstifte & Glied",
+      "menge": 1,
+      "einzelpreisNetto": 35
+     },
+     {
+      "art": "Pauschale",
+      "bezeichnung": "Dichtungssatz und Dichtigkeitsprüfung",
+      "menge": 1,
+      "einzelpreisNetto": 45
+     }
+    ],
+    "status": "offen"
+   },
+   "zahlungsstatus": "offen",
+   "notizenKunde": [],
+   "quelle": "Werkstatt",
+   "notizenIntern": [],
+   "lagerort": "Tresor",
+   "kiste": "K-21",
+   "ersatzteile": [
+    {
+     "bezeichnung": "Krone/Tubus Omega",
+     "teilenummer": "OM-1120-KR",
+     "lieferant": "Uhrenteile Großhandel (fiktiv)",
+     "menge": 1,
+     "einkaufspreis": 58,
+     "verkaufspreis": 95,
+     "status": "benötigt"
+    }
+   ]
+  },
+  {
+   "id": "a-007",
+   "nummer": "W-2026-0007",
+   "token": "asSiJSiJaA2S2aaAaAJi",
+   "kundeId": "k-feinart",
+   "status": "warten_freigabe",
+   "erstelltAm": "2026-11-09T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-11-09T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-13T09:13:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-17T10:26:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-20T11:39:00.000Z",
+     "status": "kv_erstellt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-24T12:52:00.000Z",
+     "status": "warten_freigabe",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "TAG Heuer",
+    "modell": "Carrera",
+    "referenz": "CV2010",
+    "kaliber": "Calibre 16 (Basis Valjoux 7750)",
+    "antrieb": "Automatik",
+    "material": "Edelstahl",
+    "glas": "Saphir",
+    "band": "Leder",
+    "komplikationen": [
+     "Chronograph",
+     "Tag/Datum"
+    ]
+   },
+   "befundTags": [
+    "Datum schaltet nicht",
+    "läuft"
+   ],
+   "leistungen": [
+    "datumsschaltung",
+    "teilrevision"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2026-12-16",
+   "voraussichtlichFertig": "2026-12-18",
+   "zustaendig": "Knut",
+   "kommissionsnummer": "FM-2611-03",
+   "sammellieferungId": "sl-2026-11",
+   "fotos": [],
+   "kv": {
+    "erstelltAm": "2026-11-20T11:39:00.000Z",
+    "positionen": [
+     {
+      "art": "Arbeit",
+      "bezeichnung": "Vollrevision Uhrwerk",
+      "menge": 2.5,
+      "einzelpreisNetto": 85
+     },
+     {
+      "art": "Ersatzteil",
+      "bezeichnung": "Datumsschaltrad",
+      "menge": 1,
+      "einzelpreisNetto": 42
+     }
+    ],
+    "status": "offen"
+   },
+   "zahlungsstatus": "offen",
+   "notizenKunde": [],
+   "quelle": "Werkstatt",
+   "notizenIntern": [],
+   "lagerort": "Kiste",
+   "kiste": "K-22",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-008",
+   "nummer": "W-2026-0008",
+   "token": "iS2SasaAiaJ22AssiJia",
+   "kundeId": "k-feinart",
+   "status": "warten_ersatzteile",
+   "erstelltAm": "2026-11-09T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-11-09T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-11T09:13:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-12T10:26:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-14T11:39:00.000Z",
+     "status": "kv_erstellt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-16T12:52:00.000Z",
+     "status": "warten_freigabe",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-18T13:05:00.000Z",
+     "status": "freigegeben",
+     "person": "Kunde (online)"
+    },
+    {
+     "zeit": "2026-11-19T14:18:00.000Z",
+     "status": "warten_ersatzteile",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Cartier",
+    "modell": "Santos Galbée",
+    "referenz": "2423",
+    "kaliber": "Cartier 049 (Basis ETA 2671)",
+    "antrieb": "Quarz",
+    "material": "Bicolor Stahl/Gold",
+    "glas": "Saphir",
+    "band": "Stahlband sonstiges"
+   },
+   "befundTags": [
+    "steht",
+    "Korrosion"
+   ],
+   "leistungen": [
+    "teilrevision",
+    "dichtungen"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Eilig",
+   "deadline": "2026-11-28",
+   "voraussichtlichFertig": "2026-12-07",
+   "zustaendig": "Knut",
+   "kommissionsnummer": "FM-2611-04",
+   "sammellieferungId": "sl-2026-11",
+   "fotos": [],
+   "kv": {
+    "erstelltAm": "2026-11-14T11:39:00.000Z",
+    "positionen": [
+     {
+      "art": "Arbeit",
+      "bezeichnung": "Vollrevision Uhrwerk",
+      "menge": 2,
+      "einzelpreisNetto": 85
+     },
+     {
+      "art": "Ersatzteil",
+      "bezeichnung": "Quarzwerk ETA (Austausch)",
+      "menge": 1,
+      "einzelpreisNetto": 89
+     },
+     {
+      "art": "Pauschale",
+      "bezeichnung": "Dichtungssatz und Dichtigkeitsprüfung",
+      "menge": 1,
+      "einzelpreisNetto": 45
+     }
+    ],
+    "status": "freigegeben",
+    "entscheidung": {
+     "datum": "2026-11-17T09:00:00.000Z",
+     "art": "online",
+     "durch": "Feinart MERS (Portal)"
+    }
+   },
+   "zahlungsstatus": "offen",
+   "notizenKunde": [
+    {
+     "zeit": "2026-11-25T15:00:00.000Z",
+     "autor": "Knut",
+     "text": "Das Ersatzwerk ist beim Lieferanten nachbestellt. Neue Lieferzeit ca. eine Woche."
+    }
+   ],
+   "quelle": "Werkstatt",
+   "notizenIntern": [
+    {
+     "zeit": "2026-11-25T15:00:00.000Z",
+     "autor": "Knut",
+     "text": "Lieferant hat Liefertermin zweimal verschoben – ggf. Alternative suchen."
+    }
+   ],
+   "lagerort": "Kiste",
+   "kiste": "K-19",
+   "ersatzteile": [
+    {
+     "bezeichnung": "Quarzwerk ETA",
+     "teilenummer": "ETA-F06.111",
+     "lieferant": "Uhrenteile Großhandel (fiktiv)",
+     "menge": 1,
+     "einkaufspreis": 52,
+     "verkaufspreis": 89,
+     "status": "bestellt",
+     "bestelltAm": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "id": "a-009",
+   "nummer": "W-2026-0009",
+   "token": "SSSsSAJi2sSasJJaSs2J",
+   "kundeId": "k-feinart",
+   "status": "angekuendigt",
+   "erstelltAm": "2026-11-29T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-11-29T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Feinart MERS (Portal)"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Rolex",
+    "modell": "Submariner Date",
+    "referenz": "16610",
+    "antrieb": "Automatik"
+   },
+   "befundTags": [
+    "Gang vor"
+   ],
+   "leistungen": [
+    "vollrevision"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2026-12-31",
+   "zustaendig": "Knut",
+   "kommissionsnummer": "FM-2612-01",
+   "sammellieferungId": "sl-2026-12",
+   "fotos": [],
+   "notizenKunde": [],
+   "quelle": "Geschäftskunden-Portal",
+   "notizenIntern": [],
+   "lagerort": "Werkbank",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-010",
+   "nummer": "W-2026-0010",
+   "token": "a2sSAss2sSJ2sasJ2aaA",
+   "kundeId": "k-feinart",
+   "status": "angekuendigt",
+   "erstelltAm": "2026-11-29T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-11-29T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Feinart MERS (Portal)"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Zenith",
+    "modell": "El Primero",
+    "referenz": "01.0040.400",
+    "antrieb": "Automatik"
+   },
+   "befundTags": [
+    "Chronograph-Fehler"
+   ],
+   "leistungen": [
+    "chrono_service"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2026-12-31",
+   "zustaendig": "Knut",
+   "kommissionsnummer": "FM-2612-02",
+   "sammellieferungId": "sl-2026-12",
+   "fotos": [],
+   "notizenKunde": [],
+   "quelle": "Geschäftskunden-Portal",
+   "notizenIntern": [],
+   "lagerort": "Werkbank",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-011",
+   "nummer": "W-2026-0011",
+   "token": "isaASaisiJBsAsJAaJ2a",
+   "kundeId": "k-sonnenberg",
+   "status": "optik",
+   "erstelltAm": "2026-11-11T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-11-11T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-13T09:13:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-15T10:26:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-17T11:39:00.000Z",
+     "status": "kv_erstellt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-19T12:52:00.000Z",
+     "status": "warten_freigabe",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-21T13:05:00.000Z",
+     "status": "freigegeben",
+     "person": "Kunde (online)"
+    },
+    {
+     "zeit": "2026-11-23T14:18:00.000Z",
+     "status": "warten_ersatzteile",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-25T15:31:00.000Z",
+     "status": "revision",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-27T08:44:00.000Z",
+     "status": "optik",
+     "person": "David"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Cartier",
+    "modell": "Tank Française",
+    "referenz": "W51008Q3",
+    "antrieb": "Quarz",
+    "material": "Edelstahl",
+    "glas": "Saphir",
+    "band": "Stahlband sonstiges"
+   },
+   "befundTags": [
+    "Gehäuse zerkratzt"
+   ],
+   "leistungen": [
+    "batterie",
+    "polieren",
+    "band_aufbereiten"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2026-12-07",
+   "voraussichtlichFertig": "2026-12-05",
+   "zustaendig": "David",
+   "fotos": [],
+   "kv": {
+    "erstelltAm": "2026-11-17T11:39:00.000Z",
+    "positionen": [
+     {
+      "art": "Pauschale",
+      "bezeichnung": "Batteriewechsel inkl. Dichtigkeitstest",
+      "menge": 1,
+      "einzelpreisNetto": 25
+     },
+     {
+      "art": "Pauschale",
+      "bezeichnung": "Gehäuse und Band polieren/satinieren",
+      "menge": 1,
+      "einzelpreisNetto": 120
+     },
+     {
+      "art": "Pauschale",
+      "bezeichnung": "Band aufbereiten",
+      "menge": 1,
+      "einzelpreisNetto": 90
+     }
+    ],
+    "status": "freigegeben",
+    "entscheidung": {
+     "datum": "2026-11-16T09:00:00.000Z",
+     "art": "telefonisch",
+     "durch": "Knut"
+    }
+   },
+   "zahlungsstatus": "offen",
+   "notizenKunde": [],
+   "quelle": "Werkstatt",
+   "notizenIntern": [],
+   "lagerort": "Werkbank",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-012",
+   "nummer": "W-2026-0012",
+   "token": "Ss2saai2JJJ22Ai2iaas",
+   "kundeId": "k-sonnenberg",
+   "status": "dichtigkeit",
+   "erstelltAm": "2026-11-06T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-11-06T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-08T09:13:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-10T10:26:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-13T11:39:00.000Z",
+     "status": "kv_erstellt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-15T12:52:00.000Z",
+     "status": "warten_freigabe",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-17T13:05:00.000Z",
+     "status": "freigegeben",
+     "person": "Kunde (online)"
+    },
+    {
+     "zeit": "2026-11-19T14:18:00.000Z",
+     "status": "warten_ersatzteile",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-21T15:31:00.000Z",
+     "status": "revision",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-23T08:44:00.000Z",
+     "status": "optik",
+     "person": "David"
+    },
+    {
+     "zeit": "2026-11-26T09:57:00.000Z",
+     "status": "regulierung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-28T10:10:00.000Z",
+     "status": "dichtigkeit",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Longines",
+    "modell": "HydroConquest",
+    "referenz": "L3.781.4",
+    "kaliber": "L888",
+    "antrieb": "Automatik",
+    "material": "Edelstahl",
+    "glas": "Saphir",
+    "band": "Kautschuk",
+    "komplikationen": [
+     "Datum",
+     "Taucherlünette"
+    ]
+   },
+   "befundTags": [
+    "Feuchtigkeit/Kondenswasser"
+   ],
+   "leistungen": [
+    "vollrevision",
+    "dichtungen"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2026-12-05",
+   "voraussichtlichFertig": "2026-12-03",
+   "zustaendig": "Knut",
+   "fotos": [],
+   "kv": {
+    "erstelltAm": "2026-11-13T11:39:00.000Z",
+    "positionen": [
+     {
+      "art": "Arbeit",
+      "bezeichnung": "Vollrevision Uhrwerk",
+      "menge": 3.5,
+      "einzelpreisNetto": 85
+     },
+     {
+      "art": "Pauschale",
+      "bezeichnung": "Dichtungssatz und Dichtigkeitsprüfung",
+      "menge": 1,
+      "einzelpreisNetto": 45
+     }
+    ],
+    "status": "freigegeben",
+    "entscheidung": {
+     "datum": "2026-11-12T09:00:00.000Z",
+     "art": "E-Mail",
+     "durch": "Knut"
+    }
+   },
+   "zahlungsstatus": "offen",
+   "notizenKunde": [],
+   "quelle": "Werkstatt",
+   "notizenIntern": [],
+   "lagerort": "Werkbank",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-013",
+   "nummer": "W-2026-0013",
+   "token": "JSSJ22J2S2aasSSaaaS2",
+   "kundeId": "k-sonnenberg",
+   "status": "kv_erstellt",
+   "erstelltAm": "2026-11-25T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-11-25T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-26T09:13:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-28T10:26:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-29T11:39:00.000Z",
+     "status": "kv_erstellt",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Taschenuhr",
+    "marke": "Sonstige",
+    "modell": "IWC Savonette (ca. 1920)",
+    "antrieb": "Handaufzug",
+    "material": "Silber",
+    "glas": "Acryl/Hesalit",
+    "band": "ohne Band"
+   },
+   "befundTags": [
+    "steht",
+    "fehlende Teile",
+    "Vorreparatur erkennbar"
+   ],
+   "leistungen": [
+    "vollrevision",
+    "zugfeder"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2026-12-26",
+   "voraussichtlichFertig": "2026-12-22",
+   "zustaendig": "Knut",
+   "fotos": [],
+   "kv": {
+    "erstelltAm": "2026-11-29T11:39:00.000Z",
+    "positionen": [
+     {
+      "art": "Arbeit",
+      "bezeichnung": "Vollrevision Uhrwerk",
+      "menge": 5,
+      "einzelpreisNetto": 85
+     },
+     {
+      "art": "Ersatzteil",
+      "bezeichnung": "Zugfeder (Anfertigung)",
+      "menge": 1,
+      "einzelpreisNetto": 85
+     },
+     {
+      "art": "Ersatzteil",
+      "bezeichnung": "Acrylglas gewölbt",
+      "menge": 1,
+      "einzelpreisNetto": 28
+     }
+    ],
+    "status": "offen"
+   },
+   "zahlungsstatus": "offen",
+   "notizenKunde": [],
+   "quelle": "Werkstatt",
+   "notizenIntern": [],
+   "lagerort": "Werkbank",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-014",
+   "nummer": "W-2026-0014",
+   "token": "Jaas2AaaJSiaSi22A2ia",
+   "kundeId": "k-broekelmann",
+   "status": "angekuendigt",
+   "erstelltAm": "2026-11-30T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-11-30T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Kunde (online)"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Omega",
+    "modell": "Seamaster Aqua Terra",
+    "antrieb": "Automatik",
+    "material": "Edelstahl"
+   },
+   "befundTags": [
+    "Gang nach",
+    "Glas zerkratzt"
+   ],
+   "befundNotiz": "Die Uhr geht ca. 30 Sekunden am Tag nach, letzter Service vor 8 Jahren.",
+   "leistungen": [
+    "vollrevision"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "wunschtermin": "2026-12-07",
+   "zustaendig": "Knut",
+   "fotos": [
+    {
+     "id": "f20",
+     "kategorie": "Eingang",
+     "zeit": "2026-11-30T10:00:00.000Z",
+     "kundensichtbar": true,
+     "src": "demo:eingang",
+     "beschreibung": "Foto aus der Online-Anfrage"
+    }
+   ],
+   "notizenKunde": [],
+   "quelle": "Online-Anfrage",
+   "anfrageAngenommen": false,
+   "notizenIntern": [],
+   "lagerort": "Werkbank",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-015",
+   "nummer": "W-2026-0015",
+   "token": "A2AaSsaasi2J2saaiJsA",
+   "kundeId": "k-tiedemann",
+   "status": "angekuendigt",
+   "erstelltAm": "2026-12-01T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-12-01T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Kunde (online)"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Junghans",
+    "modell": "max bill Handaufzug",
+    "antrieb": "Handaufzug",
+    "material": "Edelstahl"
+   },
+   "befundTags": [
+    "steht"
+   ],
+   "befundNotiz": "Lässt sich nicht mehr aufziehen.",
+   "leistungen": [
+    "kv_befund"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "wunschtermin": "2026-12-04",
+   "zustaendig": "Knut",
+   "fotos": [],
+   "notizenKunde": [],
+   "quelle": "Online-Anfrage",
+   "anfrageAngenommen": false,
+   "notizenIntern": [],
+   "lagerort": "Werkbank",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-016",
+   "nummer": "W-2026-0016",
+   "token": "ia22iasASiSJ2aAiasSS",
+   "kundeId": "k-wendtland",
+   "status": "eingegangen",
+   "erstelltAm": "2026-11-30T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-11-30T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-12-01T09:13:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Seiko",
+    "modell": "Prospex SPB143",
+    "referenz": "SPB143J1",
+    "kaliber": "Seiko 6R35",
+    "antrieb": "Automatik",
+    "material": "Edelstahl",
+    "glas": "Saphir",
+    "band": "Stahlband sonstiges",
+    "komplikationen": [
+     "Datum",
+     "Taucherlünette"
+    ]
+   },
+   "befundTags": [
+    "Gang vor",
+    "magnetisiert"
+   ],
+   "leistungen": [
+    "regulierung",
+    "entmagnetisieren"
+   ],
+   "lieferumfang": [
+    "Originalbox",
+    "Papiere/Garantiekarte"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2026-12-13",
+   "voraussichtlichFertig": "2026-12-09",
+   "zustaendig": "Knut",
+   "fotos": [
+    {
+     "id": "f30",
+     "kategorie": "Eingang",
+     "zeit": "2026-11-30T10:00:00.000Z",
+     "kundensichtbar": true,
+     "src": "demo:eingang",
+     "beschreibung": "Vorderseite bei Eingang"
+    },
+    {
+     "id": "f31",
+     "kategorie": "Eingang",
+     "zeit": "2026-11-30T10:00:00.000Z",
+     "kundensichtbar": false,
+     "src": "demo:rueckseite",
+     "beschreibung": "Rückseite (intern)"
+    }
+   ],
+   "notizenKunde": [],
+   "quelle": "Werkstatt",
+   "notizenIntern": [],
+   "lagerort": "Kiste",
+   "kiste": "K-30",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-017",
+   "nummer": "W-2026-0017",
+   "token": "2AAAJAsaaSsJSaSaAS2A",
+   "kundeId": "k-brandhorst",
+   "status": "befundung",
+   "erstelltAm": "2026-11-27T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-11-27T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-28T09:13:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-29T10:26:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Standuhr",
+    "marke": "Sonstige",
+    "modell": "Kieninger Standuhr Westminster (ca. 1975)",
+    "antrieb": "Handaufzug",
+    "material": "Bronze"
+   },
+   "befundTags": [
+    "steht",
+    "fehlende Teile"
+   ],
+   "befundNotiz": "Gewichtsseil gerissen, Pendel hängt schief.",
+   "leistungen": [
+    "grossuhr"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2027-01-05",
+   "voraussichtlichFertig": "2026-12-29",
+   "zustaendig": "Knut",
+   "fotos": [],
+   "notizenKunde": [
+    {
+     "zeit": "2026-11-28T15:00:00.000Z",
+     "autor": "Knut",
+     "text": "Wir haben die Standuhr bei Ihnen zu Hause abgeholt. Das Werk wird nun in der Werkstatt untersucht."
+    }
+   ],
+   "quelle": "Werkstatt",
+   "notizenIntern": [
+    {
+     "zeit": "2026-11-28T15:00:00.000Z",
+     "autor": "Knut",
+     "text": "Gehäuse steht beim Kunden, nur Werk + Pendel + Gewichte mitgenommen. Rückbau vor Ort einplanen (2 Std.)."
+    }
+   ],
+   "lagerort": "Werkbank",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-018",
+   "nummer": "W-2026-0018",
+   "token": "Lq7mK2xR9vTz4NpW8cHd",
+   "kundeId": "k-lindqvist",
+   "status": "warten_freigabe",
+   "erstelltAm": "2026-11-22T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-11-22T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-24T09:13:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-25T10:26:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-27T11:39:00.000Z",
+     "status": "kv_erstellt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-28T12:52:00.000Z",
+     "status": "warten_freigabe",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Rolex",
+    "modell": "Submariner",
+    "referenz": "14060M",
+    "seriennummer": "DEMO-0000-123",
+    "kaliber": "Rolex 3130",
+    "antrieb": "Automatik",
+    "material": "Edelstahl",
+    "glas": "Saphir",
+    "band": "Oyster",
+    "komplikationen": [
+     "Taucherlünette"
+    ],
+    "wasserdichtheit": "30 bar / 300 m",
+    "wert": 8500
+   },
+   "befundTags": [
+    "Gang nach",
+    "Krone defekt/schwergängig",
+    "Gehäuse zerkratzt"
+   ],
+   "befundNotiz": "Krone lässt sich nur schwer einschrauben.",
+   "leistungen": [
+    "vollrevision",
+    "krone_tubus",
+    "polieren"
+   ],
+   "lieferumfang": [
+    "Originalbox",
+    "Papiere/Garantiekarte",
+    "Zusatzglieder"
+   ],
+   "prioritaet": "Eilig",
+   "deadline": "2026-12-19",
+   "voraussichtlichFertig": "2026-12-17",
+   "zustaendig": "Knut",
+   "fotos": [
+    {
+     "id": "f40",
+     "kategorie": "Eingang",
+     "zeit": "2026-11-22T10:00:00.000Z",
+     "kundensichtbar": true,
+     "src": "demo:eingang",
+     "beschreibung": "Vorderseite bei Eingang"
+    },
+    {
+     "id": "f41",
+     "kategorie": "Befund/Schaden",
+     "zeit": "2026-11-24T10:00:00.000Z",
+     "kundensichtbar": true,
+     "src": "demo:befund",
+     "beschreibung": "Kratzer an der Bandanstoß-Kante"
+    },
+    {
+     "id": "f42",
+     "kategorie": "Werk",
+     "zeit": "2026-11-25T10:00:00.000Z",
+     "kundensichtbar": true,
+     "src": "demo:werk",
+     "beschreibung": "Rolex 3130 – Werk vor der Revision"
+    },
+    {
+     "id": "f43",
+     "kategorie": "Befund/Schaden",
+     "zeit": "2026-11-25T10:00:00.000Z",
+     "kundensichtbar": false,
+     "src": "demo:befund",
+     "beschreibung": "Tubus korrodiert (intern, Detail)"
+    }
+   ],
+   "kv": {
+    "erstelltAm": "2026-11-29T14:00:00.000Z",
+    "positionen": [
+     {
+      "art": "Arbeit",
+      "bezeichnung": "Vollrevision Uhrwerk",
+      "menge": 4,
+      "einzelpreisNetto": 85
+     },
+     {
+      "art": "Ersatzteil",
+      "bezeichnung": "Krone Triplock mit Tubus (Original)",
+      "menge": 1,
+      "einzelpreisNetto": 165
+     },
+     {
+      "art": "Pauschale",
+      "bezeichnung": "Gehäuse und Band polieren/satinieren",
+      "menge": 1,
+      "einzelpreisNetto": 120
+     },
+     {
+      "art": "Pauschale",
+      "bezeichnung": "Dichtungssatz und Dichtigkeitsprüfung",
+      "menge": 1,
+      "einzelpreisNetto": 45
+     }
+    ],
+    "status": "offen"
+   },
+   "zahlungsstatus": "offen",
+   "notizenKunde": [
+    {
+     "zeit": "2026-11-25T15:00:00.000Z",
+     "autor": "Knut",
+     "text": "Ihre Submariner ist in einem gepflegten Zustand. Die Krone sollte aus Sicherheitsgründen samt Tubus erneuert werden, damit die Uhr wieder dicht ist."
+    }
+   ],
+   "quelle": "Werkstatt",
+   "notizenIntern": [
+    {
+     "zeit": "2026-11-25T15:00:00.000Z",
+     "autor": "Knut",
+     "text": "Kunde möchte Kanten möglichst scharf erhalten – nur leicht polieren!"
+    },
+    {
+     "zeit": "2026-11-26T15:00:00.000Z",
+     "autor": "Knut",
+     "text": "Krone bei Lieferant für 98 € EK reserviert."
+    }
+   ],
+   "lagerort": "Tresor",
+   "kiste": "K-24",
+   "ersatzteile": [
+    {
+     "bezeichnung": "Krone Triplock mit Tubus",
+     "teilenummer": "RLX-24-603-0",
+     "lieferant": "Uhrenteile Großhandel (fiktiv)",
+     "menge": 1,
+     "einkaufspreis": 98,
+     "verkaufspreis": 165,
+     "status": "benötigt"
+    }
+   ]
+  },
+  {
+   "id": "a-019",
+   "nummer": "W-2026-0019",
+   "token": "aaSAsA2a2iiiSAAssssi",
+   "kundeId": "k-oppermann",
+   "status": "freigegeben",
+   "erstelltAm": "2026-11-19T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-11-19T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-21T09:13:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-23T10:26:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-25T11:39:00.000Z",
+     "status": "kv_erstellt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-26T12:52:00.000Z",
+     "status": "warten_freigabe",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-28T13:05:00.000Z",
+     "status": "freigegeben",
+     "person": "Kunde (online)"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Nomos",
+    "modell": "Tangente 38",
+    "kaliber": "Nomos Alpha",
+    "antrieb": "Handaufzug",
+    "material": "Edelstahl",
+    "glas": "Saphir",
+    "band": "Leder",
+    "komplikationen": [
+     "Kleine Sekunde"
+    ]
+   },
+   "befundTags": [
+    "Gang nach"
+   ],
+   "leistungen": [
+    "vollrevision"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2026-12-15",
+   "voraussichtlichFertig": "2026-12-13",
+   "zustaendig": "Knut",
+   "fotos": [],
+   "kv": {
+    "erstelltAm": "2026-11-25T11:39:00.000Z",
+    "positionen": [
+     {
+      "art": "Arbeit",
+      "bezeichnung": "Vollrevision Uhrwerk",
+      "menge": 3.5,
+      "einzelpreisNetto": 85
+     },
+     {
+      "art": "Pauschale",
+      "bezeichnung": "Dichtungssatz und Dichtigkeitsprüfung",
+      "menge": 1,
+      "einzelpreisNetto": 45
+     }
+    ],
+    "status": "freigegeben",
+    "entscheidung": {
+     "datum": "2026-11-30T09:00:00.000Z",
+     "art": "online",
+     "durch": "Kunde (online)",
+     "kommentar": "Bitte auch das Lederband gleich mit reinigen, danke!"
+    }
+   },
+   "zahlungsstatus": "offen",
+   "notizenKunde": [],
+   "quelle": "Werkstatt",
+   "notizenIntern": [],
+   "lagerort": "Kiste",
+   "kiste": "K-25",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-020",
+   "nummer": "W-2026-0020",
+   "token": "AaJASiASssAJAAJai2Sa",
+   "kundeId": "k-haverkamp",
+   "status": "regulierung",
+   "erstelltAm": "2026-11-01T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-11-01T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-04T09:13:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-06T10:26:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-09T11:39:00.000Z",
+     "status": "kv_erstellt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-12T12:52:00.000Z",
+     "status": "warten_freigabe",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-15T13:05:00.000Z",
+     "status": "freigegeben",
+     "person": "Kunde (online)"
+    },
+    {
+     "zeit": "2026-11-17T14:18:00.000Z",
+     "status": "warten_ersatzteile",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-20T15:31:00.000Z",
+     "status": "revision",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-23T08:44:00.000Z",
+     "status": "optik",
+     "person": "David"
+    },
+    {
+     "zeit": "2026-11-25T09:57:00.000Z",
+     "status": "regulierung",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Longines",
+    "modell": "Flagship (1960er)",
+    "kaliber": "Longines 340",
+    "antrieb": "Automatik",
+    "material": "Gelbgold",
+    "glas": "Acryl/Hesalit",
+    "band": "Leder"
+   },
+   "befundTags": [
+    "steht",
+    "Vorreparatur erkennbar"
+   ],
+   "leistungen": [
+    "vollrevision",
+    "glaswechsel"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2026-11-27",
+   "voraussichtlichFertig": "2026-12-05",
+   "zustaendig": "Knut",
+   "fotos": [],
+   "kv": {
+    "erstelltAm": "2026-11-09T11:39:00.000Z",
+    "positionen": [
+     {
+      "art": "Arbeit",
+      "bezeichnung": "Vollrevision Uhrwerk",
+      "menge": 4.5,
+      "einzelpreisNetto": 85
+     },
+     {
+      "art": "Ersatzteil",
+      "bezeichnung": "Acrylglas",
+      "menge": 1,
+      "einzelpreisNetto": 28
+     }
+    ],
+    "status": "freigegeben",
+    "entscheidung": {
+     "datum": "2026-11-07T09:00:00.000Z",
+     "art": "telefonisch",
+     "durch": "Knut"
+    }
+   },
+   "zahlungsstatus": "offen",
+   "notizenKunde": [
+    {
+     "zeit": "2026-11-27T15:00:00.000Z",
+     "autor": "Knut",
+     "text": "Ihre Uhr läuft wieder! Sie liegt nun einige Tage auf der Zeitwaage, damit die Gangwerte stabil sind. Das dauert bei Vintage-Uhren etwas länger."
+    }
+   ],
+   "quelle": "Werkstatt",
+   "notizenIntern": [
+    {
+     "zeit": "2026-11-27T15:00:00.000Z",
+     "autor": "Knut",
+     "text": "Amplitude nach Revision erst 230°, nachregulieren."
+    }
+   ],
+   "lagerort": "Werkbank",
+   "kiste": "K-12",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-021",
+   "nummer": "W-2026-0021",
+   "token": "a2JAJaJSASiAsSJaJ2Ji",
+   "kundeId": "k-yilmazer",
+   "status": "fertig",
+   "erstelltAm": "2026-11-16T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-11-16T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-17T09:13:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-18T10:26:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-19T11:39:00.000Z",
+     "status": "kv_erstellt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-20T12:52:00.000Z",
+     "status": "warten_freigabe",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-21T13:05:00.000Z",
+     "status": "freigegeben",
+     "person": "Kunde (online)"
+    },
+    {
+     "zeit": "2026-11-22T14:18:00.000Z",
+     "status": "warten_ersatzteile",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-24T15:31:00.000Z",
+     "status": "revision",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-25T08:44:00.000Z",
+     "status": "optik",
+     "person": "David"
+    },
+    {
+     "zeit": "2026-11-26T09:57:00.000Z",
+     "status": "regulierung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-27T10:10:00.000Z",
+     "status": "dichtigkeit",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-28T11:23:00.000Z",
+     "status": "endkontrolle",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-29T12:36:00.000Z",
+     "status": "fertig",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Tissot",
+    "modell": "PRX Powermatic 80",
+    "kaliber": "Powermatic 80",
+    "antrieb": "Automatik",
+    "material": "Edelstahl",
+    "glas": "Saphir",
+    "band": "Stahlband sonstiges"
+   },
+   "befundTags": [
+    "Band defekt"
+   ],
+   "leistungen": [
+    "band_kuerzen",
+    "bandreparatur"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2026-12-03",
+   "voraussichtlichFertig": "2026-11-30",
+   "zustaendig": "Knut",
+   "fotos": [],
+   "kv": {
+    "erstelltAm": "2026-11-19T11:39:00.000Z",
+    "positionen": [
+     {
+      "art": "Pauschale",
+      "bezeichnung": "Bandreparatur (Stifte, Glied)",
+      "menge": 1,
+      "einzelpreisNetto": 40
+     }
+    ],
+    "status": "freigegeben",
+    "entscheidung": {
+     "datum": "2026-11-19T09:00:00.000Z",
+     "art": "online",
+     "durch": "Kunde (online)"
+    }
+   },
+   "endbetragBrutto": 47.6,
+   "zahlungsstatus": "offen",
+   "notizenKunde": [],
+   "quelle": "Werkstatt",
+   "notizenIntern": [],
+   "lagerort": "Ausgang",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-022",
+   "nummer": "W-2026-0022",
+   "token": "sSiJa2aSJSSi2sABaSAs",
+   "kundeId": "k-kessler",
+   "status": "abgeschlossen",
+   "erstelltAm": "2026-10-02T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-10-02T08:00:00.000Z",
+     "status": "angekuendigt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-04T09:13:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-06T10:26:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-08T11:39:00.000Z",
+     "status": "kv_erstellt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-11T12:52:00.000Z",
+     "status": "warten_freigabe",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-13T13:05:00.000Z",
+     "status": "freigegeben",
+     "person": "Kunde (online)"
+    },
+    {
+     "zeit": "2026-10-15T14:18:00.000Z",
+     "status": "warten_ersatzteile",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-17T15:31:00.000Z",
+     "status": "revision",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-19T08:44:00.000Z",
+     "status": "optik",
+     "person": "David"
+    },
+    {
+     "zeit": "2026-10-21T09:57:00.000Z",
+     "status": "regulierung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-23T10:10:00.000Z",
+     "status": "dichtigkeit",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-26T11:23:00.000Z",
+     "status": "endkontrolle",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-28T12:36:00.000Z",
+     "status": "fertig",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-30T13:49:00.000Z",
+     "status": "abgeschlossen",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Hamilton",
+    "modell": "Khaki Field Mechanical",
+    "kaliber": "H-50",
+    "antrieb": "Handaufzug",
+    "material": "Edelstahl",
+    "glas": "Saphir",
+    "band": "Textil/NATO"
+   },
+   "befundTags": [
+    "Gang vor"
+   ],
+   "leistungen": [
+    "vollrevision"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2026-11-01",
+   "voraussichtlichFertig": "2026-10-30",
+   "zustaendig": "Knut",
+   "fotos": [],
+   "kv": {
+    "erstelltAm": "2026-10-08T11:39:00.000Z",
+    "positionen": [
+     {
+      "art": "Arbeit",
+      "bezeichnung": "Vollrevision Uhrwerk",
+      "menge": 3,
+      "einzelpreisNetto": 85
+     },
+     {
+      "art": "Pauschale",
+      "bezeichnung": "Dichtungssatz und Dichtigkeitsprüfung",
+      "menge": 1,
+      "einzelpreisNetto": 45
+     }
+    ],
+    "status": "freigegeben",
+    "entscheidung": {
+     "datum": "2026-10-07T09:00:00.000Z",
+     "art": "online",
+     "durch": "Kunde (online)"
+    }
+   },
+   "endbetragBrutto": 357,
+   "rechnungsnummer": "R-2026-0391",
+   "zahlungsstatus": "bezahlt",
+   "garantieBis": "2028-10-31",
+   "notizenKunde": [],
+   "quelle": "Werkstatt",
+   "notizenIntern": [],
+   "lagerort": "Ausgang",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-023",
+   "nummer": "W-2026-0023",
+   "token": "aa2SAisiJJaAJaSASsAS",
+   "kundeId": "k-overbeck",
+   "status": "reklamation",
+   "erstelltAm": "2026-11-23T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-11-23T08:00:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-25T09:13:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-27T10:26:00.000Z",
+     "status": "reklamation",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Armbanduhr",
+    "marke": "Sinn",
+    "modell": "556 I",
+    "kaliber": "Sellita SW200-1",
+    "antrieb": "Automatik",
+    "material": "Edelstahl",
+    "glas": "Saphir",
+    "band": "Stahlband sonstiges",
+    "komplikationen": [
+     "Datum"
+    ]
+   },
+   "befundTags": [
+    "Gang nach"
+   ],
+   "befundNotiz": "Revision bei uns im März 2026 – Garantiefall.",
+   "leistungen": [
+    "regulierung"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2026-12-11",
+   "voraussichtlichFertig": "2026-12-08",
+   "zustaendig": "Knut",
+   "fotos": [],
+   "garantiefall": true,
+   "garantieBis": "2028-03-25",
+   "notizenKunde": [
+    {
+     "zeit": "2026-11-26T15:00:00.000Z",
+     "autor": "Knut",
+     "text": "Wir haben eine verharzte Stelle in der Ölung gefunden. Die Nacharbeit ist für Sie selbstverständlich kostenlos (Garantie)."
+    }
+   ],
+   "quelle": "Werkstatt",
+   "notizenIntern": [],
+   "lagerort": "Werkbank",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-024",
+   "nummer": "W-2026-0024",
+   "token": "SiAJSAAi22s2i2isJsAA",
+   "kundeId": "k-lindqvist",
+   "status": "pausiert",
+   "erstelltAm": "2026-10-22T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-10-22T08:00:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-25T09:13:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-10-29T10:26:00.000Z",
+     "status": "pausiert",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Tischuhr/Pendule",
+    "marke": "Sonstige",
+    "modell": "Pendule Louis XVI (ca. 1890)",
+    "antrieb": "Handaufzug",
+    "material": "vergoldet/plaqué"
+   },
+   "befundTags": [
+    "steht",
+    "fehlende Teile"
+   ],
+   "leistungen": [
+    "grossuhr"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "deadline": "2027-01-30",
+   "zustaendig": "Knut",
+   "fotos": [],
+   "notizenKunde": [
+    {
+     "zeit": "2026-10-31T15:00:00.000Z",
+     "autor": "Knut",
+     "text": "Wir pausieren den Auftrag auf Ihren Wunsch bis nach den Feiertagen."
+    }
+   ],
+   "quelle": "Werkstatt",
+   "notizenIntern": [],
+   "lagerort": "Tresor",
+   "ersatzteile": []
+  },
+  {
+   "id": "a-025",
+   "nummer": "W-2026-0025",
+   "token": "issSsSSiJaJaJjiiJasa",
+   "kundeId": "k-wendtland",
+   "status": "abgelehnt",
+   "erstelltAm": "2026-11-11T08:00:00.000Z",
+   "verlauf": [
+    {
+     "zeit": "2026-11-11T08:00:00.000Z",
+     "status": "eingegangen",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-13T09:13:00.000Z",
+     "status": "befundung",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-15T10:26:00.000Z",
+     "status": "kv_erstellt",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-17T11:39:00.000Z",
+     "status": "warten_freigabe",
+     "person": "Knut"
+    },
+    {
+     "zeit": "2026-11-19T12:52:00.000Z",
+     "status": "abgelehnt",
+     "person": "Knut"
+    }
+   ],
+   "uhr": {
+    "typ": "Wecker",
+    "marke": "Junghans",
+    "modell": "Reisewecker (1950er)",
+    "antrieb": "Handaufzug",
+    "material": "vergoldet/plaqué"
+   },
+   "befundTags": [
+    "steht",
+    "Korrosion",
+    "fehlende Teile"
+   ],
+   "leistungen": [
+    "kv_befund"
+   ],
+   "lieferumfang": [
+    "nur Uhr"
+   ],
+   "prioritaet": "Normal",
+   "zustaendig": "Knut",
+   "fotos": [],
+   "kv": {
+    "erstelltAm": "2026-11-15T10:26:00.000Z",
+    "positionen": [
+     {
+      "art": "Arbeit",
+      "bezeichnung": "Vollrevision Uhrwerk",
+      "menge": 3,
+      "einzelpreisNetto": 85
+     },
+     {
+      "art": "Ersatzteil",
+      "bezeichnung": "Unruh komplett (Ersatz)",
+      "menge": 1,
+      "einzelpreisNetto": 120
+     }
+    ],
+    "status": "abgelehnt",
+    "entscheidung": {
+     "datum": "2026-11-19T09:00:00.000Z",
+     "art": "online",
+     "durch": "Kunde (online)",
+     "kommentar": "Das lohnt sich für mich leider nicht. Bitte unrepariert zurück."
+    }
+   },
+   "zahlungsstatus": "offen",
+   "notizenKunde": [],
+   "quelle": "Werkstatt",
+   "notizenIntern": [],
+   "lagerort": "Ausgang",
+   "ersatzteile": []
+  }
+ ],
+ "zaehler": {
+  "2026": 25
+ }
+}
