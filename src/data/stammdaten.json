@@ -1,0 +1,150 @@
+{
+  "firma": {
+    "name": "Uhrmacherwerkstatt Moers",
+    "untertitel": "Meisterbetrieb für Revision, Reparatur und Aufbereitung",
+    "inhaber": "Knut (Uhrmachermeister)",
+    "strasse": "Musterstraße 12",
+    "plz": "47441",
+    "ort": "Moers",
+    "telefon": "02841 000000",
+    "whatsapp": "4915100000000",
+    "email": "info@uhrmacherwerkstatt-moers.example",
+    "oeffnungszeiten": ["Di – Fr: 10:00 – 13:00 und 14:30 – 18:00 Uhr", "Sa: 10:00 – 13:00 Uhr", "Mo: nach Vereinbarung"],
+    "stundensatz": 85,
+    "mwstSatz": 19,
+    "garantieMonate": 24,
+    "standardFreigabeLimit": 0
+  },
+
+  "kundenPhasen": [
+    { "id": "angemeldet", "name": "Angemeldet", "beschreibung": "Ihre Uhr ist bei uns angekündigt." },
+    { "id": "eingang", "name": "Eingang & Befund", "beschreibung": "Ihre Uhr ist eingetroffen und wird begutachtet." },
+    { "id": "kv", "name": "Kostenvoranschlag", "beschreibung": "Wir haben die Kosten ermittelt." },
+    { "id": "arbeit", "name": "In Arbeit", "beschreibung": "Ihre Uhr wird revidiert bzw. aufbereitet." },
+    { "id": "pruefung", "name": "Qualitätsprüfung", "beschreibung": "Gang, Dichtigkeit und Optik werden geprüft." },
+    { "id": "fertig", "name": "Fertig", "beschreibung": "Ihre Uhr ist abholbereit bzw. versandbereit." },
+    { "id": "uebergeben", "name": "Übergeben", "beschreibung": "Ihre Uhr wurde abgeholt oder versendet." }
+  ],
+
+  "status": [
+    { "id": "angekuendigt", "nr": 1, "name": "Angekündigt", "farbe": "#8e8e93", "kundenPhase": "angemeldet", "kundenText": "Wir erwarten Ihre Uhr." },
+    { "id": "eingegangen", "nr": 2, "name": "Eingegangen / Annahme", "farbe": "#5b7fa6", "kundenPhase": "eingang", "kundenText": "Ihre Uhr ist sicher bei uns eingetroffen und fotografisch dokumentiert." },
+    { "id": "befundung", "nr": 3, "name": "Befundung / Diagnose", "farbe": "#4f6d9a", "kundenPhase": "eingang", "kundenText": "Der Uhrmachermeister untersucht Ihre Uhr." },
+    { "id": "kv_erstellt", "nr": 4, "name": "Kostenvoranschlag erstellt", "farbe": "#b8860b", "kundenPhase": "kv", "kundenText": "Der Kostenvoranschlag ist erstellt." },
+    { "id": "warten_freigabe", "nr": 5, "name": "Warten auf Freigabe (Kunde)", "farbe": "#d08c1f", "kundenPhase": "kv", "kundenText": "Bitte prüfen Sie den Kostenvoranschlag und geben Sie ihn frei." },
+    { "id": "freigegeben", "nr": 6, "name": "Freigegeben", "farbe": "#6b8e23", "kundenPhase": "arbeit", "kundenText": "Vielen Dank für Ihre Freigabe – die Arbeiten sind eingeplant." },
+    { "id": "warten_ersatzteile", "nr": 7, "name": "Warten auf Ersatzteile", "farbe": "#a0522d", "kundenPhase": "arbeit", "kundenText": "Benötigte Originalteile sind bestellt." },
+    { "id": "revision", "nr": 8, "name": "In Revision", "farbe": "#2e7d6b", "kundenPhase": "arbeit", "kundenText": "Das Werk wird zerlegt, gereinigt, geölt und montiert." },
+    { "id": "optik", "nr": 9, "name": "Optische Aufbereitung", "farbe": "#3a8f8f", "kundenPhase": "arbeit", "kundenText": "Gehäuse und Band werden aufbereitet." },
+    { "id": "regulierung", "nr": 10, "name": "Regulierung & Gangprüfung", "farbe": "#5a6fb0", "kundenPhase": "pruefung", "kundenText": "Die Gangwerte werden auf der Zeitwaage geprüft (Dauertest)." },
+    { "id": "dichtigkeit", "nr": 11, "name": "Dichtigkeitsprüfung", "farbe": "#4a7fb5", "kundenPhase": "pruefung", "kundenText": "Die Wasserdichtheit wird geprüft." },
+    { "id": "endkontrolle", "nr": 12, "name": "Endkontrolle / QS", "farbe": "#6a5acd", "kundenPhase": "pruefung", "kundenText": "Letzte Kontrolle vor der Übergabe." },
+    { "id": "fertig", "nr": 13, "name": "Fertig – abholbereit / versandbereit", "farbe": "#2e8b57", "kundenPhase": "fertig", "kundenText": "Ihre Uhr ist fertig!" },
+    { "id": "abgeschlossen", "nr": 14, "name": "Abgeholt / Versendet", "farbe": "#3c3c43", "kundenPhase": "uebergeben", "kundenText": "Ihre Uhr wurde übergeben. Viel Freude damit!" },
+    { "id": "abgelehnt", "nr": 90, "name": "Abgelehnt – Rücksendung unrepariert", "farbe": "#9b3b3b", "kundenPhase": "fertig", "kundenText": "Sie haben den Kostenvoranschlag abgelehnt. Ihre Uhr wird unrepariert zurückgegeben.", "sonder": true },
+    { "id": "pausiert", "nr": 91, "name": "Pausiert", "farbe": "#7d7d7d", "kundenPhase": null, "kundenText": "Ihr Auftrag ruht derzeit. Wir melden uns bei Ihnen.", "sonder": true },
+    { "id": "reklamation", "nr": 92, "name": "Reklamation / Garantiefall", "farbe": "#c0392b", "kundenPhase": "arbeit", "kundenText": "Ihre Uhr wird im Rahmen der Garantie bearbeitet.", "sonder": true },
+    { "id": "storniert", "nr": 93, "name": "Storniert", "farbe": "#555555", "kundenPhase": null, "kundenText": "Dieser Auftrag wurde storniert.", "sonder": true }
+  ],
+
+  "leistungen": [
+    { "id": "vollrevision", "name": "Vollrevision / Service", "preisAb": 380, "standardMinuten": 300, "kategorie": "Uhrwerk", "aufStartseite": true, "beschreibung": "Komplette Zerlegung, Reinigung, Ölung und Regulierung des Werks." },
+    { "id": "teilrevision", "name": "Teilrevision", "preisAb": 180, "standardMinuten": 120, "kategorie": "Uhrwerk", "aufStartseite": false, "beschreibung": "" },
+    { "id": "kv_befund", "name": "Kostenvoranschlag / Befund", "preisAb": 35, "standardMinuten": 30, "kategorie": "Beratung", "aufStartseite": true, "beschreibung": "Bei Auftragserteilung wird der Betrag verrechnet." },
+    { "id": "batterie", "name": "Batteriewechsel (inkl. Dichtigkeitstest)", "preisAb": 25, "standardMinuten": 15, "kategorie": "Uhrwerk", "aufStartseite": true, "beschreibung": "Mit neuer Dichtung und Prüfung der Wasserdichtheit." },
+    { "id": "dichtigkeit", "name": "Dichtigkeitsprüfung", "preisAb": 20, "standardMinuten": 15, "kategorie": "Gehäuse", "aufStartseite": false, "beschreibung": "" },
+    { "id": "dichtungen", "name": "Dichtungen erneuern", "preisAb": 45, "standardMinuten": 30, "kategorie": "Gehäuse", "aufStartseite": false, "beschreibung": "" },
+    { "id": "glaswechsel", "name": "Glaswechsel", "preisAb": 60, "standardMinuten": 30, "kategorie": "Gehäuse", "aufStartseite": true, "beschreibung": "Saphir-, Mineral- oder Acrylglas, auf Wunsch original." },
+    { "id": "krone_tubus", "name": "Krone/Tubus tauschen", "preisAb": 70, "standardMinuten": 40, "kategorie": "Gehäuse", "aufStartseite": false, "beschreibung": "" },
+    { "id": "aufzugwelle", "name": "Aufzugwelle tauschen", "preisAb": 65, "standardMinuten": 40, "kategorie": "Uhrwerk", "aufStartseite": false, "beschreibung": "" },
+    { "id": "zugfeder", "name": "Zugfeder tauschen", "preisAb": 80, "standardMinuten": 60, "kategorie": "Uhrwerk", "aufStartseite": false, "beschreibung": "" },
+    { "id": "regulierung", "name": "Regulierung", "preisAb": 40, "standardMinuten": 30, "kategorie": "Uhrwerk", "aufStartseite": false, "beschreibung": "" },
+    { "id": "entmagnetisieren", "name": "Entmagnetisieren", "preisAb": 15, "standardMinuten": 10, "kategorie": "Uhrwerk", "aufStartseite": false, "beschreibung": "" },
+    { "id": "ultraschall", "name": "Ultraschallreinigung Gehäuse/Band", "preisAb": 30, "standardMinuten": 20, "kategorie": "Aufbereitung", "aufStartseite": false, "beschreibung": "" },
+    { "id": "polieren", "name": "Gehäuse polieren", "preisAb": 120, "standardMinuten": 90, "kategorie": "Aufbereitung", "aufStartseite": true, "beschreibung": "Werkstattpolitur mit Erhalt der originalen Kanten." },
+    { "id": "satinieren", "name": "Gehäuse satinieren/schleifen", "preisAb": 90, "standardMinuten": 60, "kategorie": "Aufbereitung", "aufStartseite": false, "beschreibung": "" },
+    { "id": "luenette", "name": "Lünette tauschen/aufbereiten", "preisAb": 80, "standardMinuten": 45, "kategorie": "Aufbereitung", "aufStartseite": false, "beschreibung": "" },
+    { "id": "laserschweissen", "name": "Laserschweißen (Dellen/Kanten)", "preisAb": 150, "standardMinuten": 90, "kategorie": "Aufbereitung", "aufStartseite": false, "beschreibung": "" },
+    { "id": "band_kuerzen", "name": "Band kürzen/anpassen", "preisAb": 15, "standardMinuten": 15, "kategorie": "Band", "aufStartseite": true, "beschreibung": "Auch während Sie warten." },
+    { "id": "bandreparatur", "name": "Bandreparatur (Stifte, Glieder, Schließe)", "preisAb": 40, "standardMinuten": 30, "kategorie": "Band", "aufStartseite": false, "beschreibung": "" },
+    { "id": "band_aufbereiten", "name": "Band aufbereiten", "preisAb": 90, "standardMinuten": 60, "kategorie": "Aufbereitung", "aufStartseite": false, "beschreibung": "" },
+    { "id": "zifferblatt", "name": "Zifferblatt restaurieren", "preisAb": 250, "standardMinuten": 0, "kategorie": "Restaurierung", "aufStartseite": false, "beschreibung": "" },
+    { "id": "zeiger", "name": "Zeiger restaurieren/tauschen", "preisAb": 60, "standardMinuten": 30, "kategorie": "Restaurierung", "aufStartseite": false, "beschreibung": "" },
+    { "id": "leuchtmasse", "name": "Leuchtmasse erneuern", "preisAb": 90, "standardMinuten": 60, "kategorie": "Restaurierung", "aufStartseite": false, "beschreibung": "" },
+    { "id": "ausschalen", "name": "Werk ausschalen/einschalen", "preisAb": 30, "standardMinuten": 20, "kategorie": "Uhrwerk", "aufStartseite": false, "beschreibung": "" },
+    { "id": "chrono_service", "name": "Chronograph-Service", "preisAb": 480, "standardMinuten": 360, "kategorie": "Uhrwerk", "aufStartseite": true, "beschreibung": "Revision von Chronographenwerken wie Valjoux 7750." },
+    { "id": "datumsschaltung", "name": "Datumsschaltung reparieren", "preisAb": 90, "standardMinuten": 60, "kategorie": "Uhrwerk", "aufStartseite": false, "beschreibung": "" },
+    { "id": "gravur", "name": "Gravur", "preisAb": 35, "standardMinuten": 0, "kategorie": "Sonstiges", "aufStartseite": false, "beschreibung": "" },
+    { "id": "gutachten", "name": "Wert-/Versicherungsgutachten", "preisAb": 75, "standardMinuten": 45, "kategorie": "Beratung", "aufStartseite": true, "beschreibung": "Schriftliches Gutachten für Ihre Versicherung." },
+    { "id": "echtheit", "name": "Echtheitsprüfung", "preisAb": 50, "standardMinuten": 30, "kategorie": "Beratung", "aufStartseite": false, "beschreibung": "" },
+    { "id": "grossuhr", "name": "Großuhr-Service (Standuhr, Wanduhr, Pendule)", "preisAb": 290, "standardMinuten": 360, "kategorie": "Großuhren", "aufStartseite": true, "beschreibung": "Auf Wunsch mit Abholung und Aufstellung vor Ort." }
+  ],
+
+  "revisionsAblauf": [
+    { "titel": "Annahme & Dokumentation", "text": "Wir fotografieren Ihre Uhr von allen Seiten und halten Lieferumfang und Zustand schriftlich fest." },
+    { "titel": "Befund & Kostenvoranschlag", "text": "Der Uhrmachermeister prüft Gang, Amplitude und Dichtigkeit. Sie erhalten einen verbindlichen Kostenvoranschlag – online zur Freigabe." },
+    { "titel": "Zerlegung & Reinigung", "text": "Das Werk wird vollständig zerlegt. Alle Teile werden in nummerierten Schalen gereinigt und geprüft." },
+    { "titel": "Montage & Ölung", "text": "Verschleißteile werden ersetzt, das Werk wird mit den vom Hersteller vorgesehenen Ölen und Fetten montiert." },
+    { "titel": "Aufbereitung", "text": "Auf Wunsch werden Gehäuse und Band geschliffen, poliert und satiniert – mit Erhalt der originalen Kanten." },
+    { "titel": "Prüfung & Übergabe", "text": "Zeitwaage in sechs Lagen, Dauertest über 24–72 Stunden und Dichtigkeitsprüfung. Danach erhalten Sie Ihre Uhr mit 24 Monaten Garantie auf unsere Arbeit." }
+  ],
+
+  "galerie": [
+    { "titel": "Taucheruhr, Edelstahl", "text": "Gehäuse satiniert und poliert, Lünette aufbereitet.", "motiv": "taucher" },
+    { "titel": "Chronograph, Gelbgold", "text": "Vollrevision Valjoux 7750, neue Dichtungen.", "motiv": "chrono" },
+    { "titel": "Taschenuhr, Silber um 1910", "text": "Zifferblatt gereinigt, neues Acrylglas.", "motiv": "tasche" }
+  ],
+
+  "uhrentypen": ["Armbanduhr", "Taschenuhr", "Standuhr", "Wanduhr", "Tischuhr/Pendule", "Wecker"],
+  "antriebe": ["Handaufzug", "Automatik", "Quarz", "Solar", "Automatik-Quarz (Kinetic)", "Funk"],
+  "komplikationen": ["Datum", "Tag/Datum", "Chronograph", "Flyback", "GMT/2. Zeitzone", "Weltzeit", "Mondphase", "Gangreserve", "Kleine Sekunde", "Wecker", "Jahreskalender", "Ewiger Kalender", "Tourbillon", "Repetition", "Taucherlünette", "Tachymeter"],
+  "marken": ["Rolex", "Tudor", "Omega", "Breitling", "TAG Heuer", "IWC", "Cartier", "Patek Philippe", "Audemars Piguet", "Vacheron Constantin", "Jaeger-LeCoultre", "Panerai", "Zenith", "Hublot", "Longines", "Tissot", "Oris", "Sinn", "Nomos", "Junghans", "Glashütte Original", "A. Lange & Söhne", "Seiko", "Grand Seiko", "Citizen", "Hamilton", "Breguet", "Blancpain", "Chopard", "Sonstige"],
+  "gehaeusematerial": ["Edelstahl", "Gelbgold", "Weißgold", "Roségold", "Platin", "Titan", "Keramik", "Bicolor Stahl/Gold", "vergoldet/plaqué", "Bronze", "Carbon", "Silber"],
+  "glas": ["Saphir", "Mineral", "Acryl/Hesalit"],
+  "band": ["Oyster", "Jubilee", "President", "Stahlband sonstiges", "Leder", "Kautschuk", "Textil/NATO", "Milanaise", "Goldband", "ohne Band"],
+  "befundTags": ["läuft", "steht", "Gang vor", "Gang nach", "Aufzug defekt", "Krone defekt/schwergängig", "Datum schaltet nicht", "Chronograph-Fehler", "Zeiger lose", "Glas zerkratzt", "Glas gesprungen", "Gehäuse zerkratzt", "Dellen/Schlagstellen", "Feuchtigkeit/Kondenswasser", "Wasserschaden", "Korrosion", "magnetisiert", "Leuchtmasse defekt", "Zifferblatt beschädigt", "Band defekt", "Schließe defekt", "fehlende Teile", "Fremdteile vermutet", "Vorreparatur erkennbar"],
+  "lieferumfang": ["Originalbox", "Papiere/Garantiekarte", "Rechnung", "Zusatzglieder", "Ersatzband", "Servicehefte", "nur Uhr"],
+  "fotoKategorien": ["Eingang", "Befund/Schaden", "Werk", "Vorher", "Nachher", "Versand/Übergabe"],
+  "prioritaeten": ["Normal", "Eilig", "Express"],
+  "mitarbeiter": ["Knut", "David"],
+  "lagerorte": ["Werkbank", "Tresor", "Kiste", "Ausgang"],
+  "kundentypen": ["Privatkunde", "Geschäftskunde/Händler", "Juwelier"],
+  "kontaktwege": ["E-Mail", "Telefon", "WhatsApp"],
+  "zahlungsstatus": ["offen", "Rechnung gestellt", "bezahlt", "überfällig"],
+  "freigabeArten": ["online", "telefonisch", "E-Mail", "schriftlich"],
+
+  "nachrichtenVorlagen": {
+    "angenommen": {
+      "betreff": "Ihre Anfrage {auftragsnummer} – Uhrmacherwerkstatt Moers",
+      "text": "Guten Tag {anrede},\n\nvielen Dank für Ihre Anfrage zu Ihrer {uhr}. Wir haben sie angenommen und erwarten Ihre Uhr gerne in unserer Werkstatt (Musterstraße 12, 47441 Moers) – persönlich oder versichert per Post.\n\nDen Fortschritt können Sie jederzeit hier verfolgen:\n{link}\n\nMit freundlichen Grüßen\nIhre Uhrmacherwerkstatt Moers"
+    },
+    "eingegangen": {
+      "betreff": "Ihre Uhr ist eingetroffen ({auftragsnummer})",
+      "text": "Guten Tag {anrede},\n\nIhre {uhr} ist sicher bei uns eingetroffen und wurde fotografisch dokumentiert. Wir melden uns, sobald der Befund vorliegt.\n\nFortschritt verfolgen: {link}\n\nMit freundlichen Grüßen\nIhre Uhrmacherwerkstatt Moers"
+    },
+    "kv_erstellt": {
+      "betreff": "Kostenvoranschlag für Ihre {uhr} ({auftragsnummer})",
+      "text": "Guten Tag {anrede},\n\nder Kostenvoranschlag für Ihre {uhr} liegt vor: {betrag} inkl. MwSt.\n\nSie können ihn hier bequem online prüfen und freigeben:\n{link}\n\nMit freundlichen Grüßen\nIhre Uhrmacherwerkstatt Moers"
+    },
+    "warten_freigabe": {
+      "betreff": "Erinnerung: Kostenvoranschlag {auftragsnummer}",
+      "text": "Guten Tag {anrede},\n\nwir warten noch auf Ihre Entscheidung zum Kostenvoranschlag über {betrag} für Ihre {uhr}.\n\nFreigabe online: {link}\n\nMit freundlichen Grüßen\nIhre Uhrmacherwerkstatt Moers"
+    },
+    "warten_ersatzteile": {
+      "betreff": "Ersatzteile bestellt ({auftragsnummer})",
+      "text": "Guten Tag {anrede},\n\nfür Ihre {uhr} haben wir Originalteile bestellt. Sobald diese eingetroffen sind, geht es weiter. Voraussichtliche Fertigstellung: {fertig}.\n\nFortschritt: {link}\n\nMit freundlichen Grüßen\nIhre Uhrmacherwerkstatt Moers"
+    },
+    "fertig": {
+      "betreff": "Ihre Uhr ist fertig! ({auftragsnummer})",
+      "text": "Guten Tag {anrede},\n\nIhre {uhr} ist fertig und kann abgeholt werden (Di–Fr 10–13 und 14:30–18 Uhr, Sa 10–13 Uhr). Auf Wunsch versenden wir sie versichert.\n\nDetails: {link}\n\nMit freundlichen Grüßen\nIhre Uhrmacherwerkstatt Moers"
+    },
+    "abgeschlossen": {
+      "betreff": "Vielen Dank für Ihren Auftrag ({auftragsnummer})",
+      "text": "Guten Tag {anrede},\n\nIhre {uhr} wurde übergeben. Auf unsere Arbeit erhalten Sie {garantie} Monate Garantie. Wir wünschen Ihnen viel Freude!\n\nMit freundlichen Grüßen\nIhre Uhrmacherwerkstatt Moers"
+    },
+    "standard": {
+      "betreff": "Neuigkeiten zu Ihrer Uhr ({auftragsnummer})",
+      "text": "Guten Tag {anrede},\n\nes gibt Neuigkeiten zu Ihrer {uhr}: {statusText}\n\nFortschritt: {link}\n\nMit freundlichen Grüßen\nIhre Uhrmacherwerkstatt Moers"
+    }
+  }
+}
