@@ -80,14 +80,14 @@ describe('Werkstatt-Backend', () => {
   });
   it('KV erstellen setzt Status "Kostenvoranschlag erstellt"', async () => {
     const { repo, dienste } = testUmgebung();
-    const a = (await repo.findeAuftragPerNummer('W-2026-0016'))!; // Großuhr in Befundung
+    const a = (await repo.findeAuftragPerNummer('W-2026-0017'))!; // Großuhr in Befundung
     const neu = await dienste.kvSpeichern(a.id, [{ art: 'Arbeit', bezeichnung: 'Großuhr-Service', menge: 4, einzelpreisNetto: 85 }], 'Knut');
     expect(neu.status).toBe('kv_erstellt');
     expect(neu.kv!.status).toBe('offen');
   });
   it('Fotos und Notizen: nur Kundenteile erscheinen im Kundenbereich', async () => {
     const { repo, dienste } = testUmgebung();
-    const a = (await repo.findeAuftragPerNummer('W-2026-0016'))!;
+    const a = (await repo.findeAuftragPerNummer('W-2026-0017'))!;
     await dienste.fotoHinzufuegen(a.id, { kategorie: 'Werk', kundensichtbar: false, src: 'data:x' });
     await dienste.notizHinzufuegen(a.id, 'intern', 'GEHEIM-123', 'Knut');
     await dienste.notizHinzufuegen(a.id, 'kunde', 'Hallo Kunde', 'Knut');

@@ -31,7 +31,7 @@ export function zuKundenAuftrag(a: Auftrag, sd: Stammdaten): KundenAuftrag {
     voraussichtlichFertig: a.voraussichtlichFertig,
     kommissionsnummer: a.kommissionsnummer,
     sammellieferungId: a.sammellieferungId,
-    verlauf: a.verlauf.map((v) => ({ zeit: v.zeit, statusName: kundenStatusName(sd, v.status) })),
+    verlauf: a.verlauf.map((v) => ({ zeit: v.zeit, status: v.status, statusName: kundenStatusName(sd, v.status) })),
     fotos: a.fotos.filter((f) => f.kundensichtbar).map((f) => ({ ...f })),
     notizen: a.notizenKunde.map((n) => ({ ...n })),
     kv: a.kv

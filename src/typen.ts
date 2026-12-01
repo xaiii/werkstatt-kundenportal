@@ -193,7 +193,7 @@ export interface KundenAuftrag {
   voraussichtlichFertig?: string;
   kommissionsnummer?: string;
   sammellieferungId?: string;
-  verlauf: { zeit: string; statusName: string }[];
+  verlauf: { zeit: string; status: StatusId; statusName: string }[];
   fotos: Foto[];
   notizen: Notiz[];
   kv?: {

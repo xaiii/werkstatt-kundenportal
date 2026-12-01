@@ -1581,8 +1581,8 @@
    ],
    "uhr": {
     "typ": "Taschenuhr",
-    "marke": "Sonstige",
-    "modell": "IWC Savonette (ca. 1920)",
+    "marke": "IWC",
+    "modell": "Savonette Taschenuhr (ca. 1920)",
     "antrieb": "Handaufzug",
     "material": "Silber",
     "glas": "Acryl/Hesalit",
@@ -1831,8 +1831,8 @@
    ],
    "uhr": {
     "typ": "Standuhr",
-    "marke": "Sonstige",
-    "modell": "Kieninger Standuhr Westminster (ca. 1975)",
+    "marke": "Kieninger",
+    "modell": "Standuhr Westminster (ca. 1975)",
     "antrieb": "Handaufzug",
     "material": "Bronze"
    },
@@ -2618,8 +2618,8 @@
    ],
    "uhr": {
     "typ": "Tischuhr/Pendule",
-    "marke": "Sonstige",
-    "modell": "Pendule Louis XVI (ca. 1890)",
+    "marke": "Französische Pendule",
+    "modell": "Louis XVI (ca. 1890)",
     "antrieb": "Handaufzug",
     "material": "vergoldet/plaqué"
    },
