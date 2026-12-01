@@ -1,5 +1,8 @@
-# Baut die Seite bei jedem Push auf "main", führt die Unit-Tests aus
-# und veröffentlicht das Ergebnis auf GitHub Pages.
+# Bei jedem Push auf "main":
+#  1. Abhängigkeiten installieren
+#  2. Unit-Tests ausführen (bei Fehlern wird NICHT veröffentlicht)
+#  3. Seite bauen (Ordner dist/)
+#  4. dist/ in den Branch "gh-pages" schreiben → GitHub Pages zeigt ihn an
 name: Tests & GitHub Pages
 
 on:
@@ -9,16 +12,14 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
   group: pages
   cancel-in-progress: true
 
 jobs:
-  build:
+  build-und-deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -27,26 +28,15 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: GitHub Pages einrichten
-        if: github.event_name != 'pull_request'
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - name: Unit-Tests
         run: npm test
       - name: Bauen
         run: npm run build
-      - uses: actions/upload-pages-artifact@v3
+      - name: Auf GitHub Pages veröffentlichen (Branch gh-pages)
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          path: dist
-
-  deploy:
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          force_orphan: true
+          commit_message: "Veröffentlichung"
